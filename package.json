@@ -1,0 +1,27 @@
+{
+  "name": "3dglo",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Dkidudy/-3DGlo#readme",
+  "bugs": {
+    "url": "https://github.com/Dkidudy/-3DGlo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dkidudy/-3DGlo.git"
+  },
+  "license": "ISC",
+  "author": "Daud Izripov",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build": "webpack --mode=production",
+    "watch": "webpack --watch --mode=development",
+    "start": "webpack serve --mode=development --open"
+  },
+  "devDependencies": {
+    "webpack": "^5.106.2",
+    "webpack-cli": "^7.0.2",
+    "webpack-dev-server": "^5.2.3"
+  }
+}
